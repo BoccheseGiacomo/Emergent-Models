@@ -1,4 +1,4 @@
-> **Note (2026).** This is an early, exploratory experiment from 2025, made while I was developing the ideas that later became Emergent Models. It is a creative prototype: the code runs and the ideas are worth a look, but the text uses terminology loosely and makes claims that were never tested rigorously. Read it as a sketch of an idea, not as a result.
+> **Note (2026).** This is an early, exploratory write-up of Emergent Models from April 2025, written before the peer-reviewed paper. It sketches the idea and why it is interesting, but it uses terminology loosely and makes claims that were not yet tested rigorously. Read it as a first draft of the idea, not as a result.
 >
 > The peer-reviewed version of this line of work is *Emergent Models* (ALIFE 2026, MIT Press): https://doi.org/10.1162/ISAL.a.953. The full paper is [arXiv 2608.14019](https://arxiv.org/abs/2608.14019); more at [emergentcomputing.org](https://emergentcomputing.org).
 
